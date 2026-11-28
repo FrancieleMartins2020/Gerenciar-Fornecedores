@@ -280,51 +280,8 @@ No Windows, se o Maven Wrapper estiver disponível:
 
 > Os comandos pressupõem que o projeto contém Maven Wrapper. Caso não contenha, utilize o Maven instalado e confirme os requisitos de execução no `pom.xml`.
 
-## 🎓 Demonstração para o exame
-
-A apresentação pode seguir esta sequência:
-
-1. Apresentar a página inicial e o objetivo do sistema.
-2. Mostrar a estrutura do projeto e as dependências no `pom.xml`.
-3. Explicar o fluxo entre Controller, Service, Repository e banco.
-4. Apresentar as entidades Fornecedor e Contrato e seu relacionamento.
-5. Demonstrar o cadastro e a listagem de fornecedores.
-6. Demonstrar a pesquisa por CNPJ.
-7. Cadastrar um contrato e mostrar sua associação ao fornecedor.
-8. Demonstrar a atualização e as regras de exclusão.
-9. Explicar as validações, as limitações encontradas e as melhorias propostas.
-
-### Atalhos para a apresentação
-
-| Assunto | Arquivo ou imagem |
-|---|---|
-| Arquitetura MVC | `docs/images/arquitetura.png` |
-| Estrutura do projeto | `pom.xml` e pacotes Java |
-| Cadastro e consulta | `FornecedorController.java` |
-| Regras de negócio | `FornecedorService.java` |
-| Persistência | `FornecedorRepository.java` |
-| Relacionamento entre entidades | `Fornecedor.java` e `Contrato.java` |
-| Banco de dados | `docs/images/09-modelo-er.png` |
-| Interface Web | `docs/images/02-listagem-fornecedores.png` |
-| Contratos | `docs/images/07-listagem-contratos.png` |
-
-## 🔧 Melhorias e evolução
-
-Entre as melhorias que podem ser avaliadas estão:
-
-- Ampliar os testes automatizados de serviços, controllers e persistência.
-- Fortalecer a validação do CNPJ.
-- Padronizar o tratamento de exceções.
-- Utilizar métodos HTTP apropriados para operações de exclusão.
-- Revisar a configuração de segurança e o tratamento de dados sensíveis.
-- Avaliar a exibição dos contratos associados diretamente à listagem de fornecedores.
-- Aprimorar a documentação do banco de dados e dos requisitos funcionais.
-
-Essas melhorias devem ser tratadas conforme as necessidades e as limitações efetivamente verificadas na implementação.
-
----
 
 ## 👩‍💻 Contexto acadêmico
 
-Projeto desenvolvido para o exame de suficiência da disciplina **Desenvolvimento Web Back End 2**, com foco em arquitetura MVC, persistência de dados, gerenciamento de fornecedores e contratos e boas práticas de desenvolvimento Web.
+Projeto desenvolvido para a disciplina **Desenvolvimento Web Back End 2**, com foco em arquitetura MVC, persistência de dados, gerenciamento de fornecedores e contratos e boas práticas de desenvolvimento Web.
 
